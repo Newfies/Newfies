@@ -41,6 +41,6 @@ Hello, its Newfies! I am self taught and highly neurodivergent. I am learning to
 </h3>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#1467](https://github.com/MorpheApp/morphe-manager/issues/1467) in [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager)
-2. 🚀 Published release [v1.0](https://github.com/Newfies/AutoHDDLetter/releases/tag/v1.0) in [Newfies/AutoHDDLetter](https://github.com/Newfies/AutoHDDLetter)
+1. ℹ️ Labeled issue [#20](https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/20) in [lucaszhongsj/ps5-payloads-atlas](https://github.com/lucaszhongsj/ps5-payloads-atlas)
+2. ❗ Opened issue [#20](https://github.com/lucaszhongsj/ps5-payloads-atlas/issues/20) in [lucaszhongsj/ps5-payloads-atlas](https://github.com/lucaszhongsj/ps5-payloads-atlas)
 <!--END_SECTION:activity-->
